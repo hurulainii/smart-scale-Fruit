@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 13
+names: ['Apel Fuji', 'Apel Honey Crips', 'Apel Malang', 'Apel Red Delicious', 'Belimbing', 'Jeruk', 'Kiwi', 'Mango', 'Peach', 'Pear', 'Pisang', 'Pitaya', 'Tomat']
+
+roboflow:
+  workspace: cinnamonnpass
+  project: thesissscale
+  version: 9
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/cinnamonnpass/thesissscale/dataset/9
